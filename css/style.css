@@ -1,0 +1,133 @@
+@font-face {
+    font-family: rest-heading;
+    src: url(../font/Forever\ Brush\ Script\ Demo.ttf);
+}
+
+body{
+    font-family: body-test;
+
+}
+h2{
+    font-family: rest-heading;
+}
+
+header{
+    height: 750px;
+    background-image: url(../image/sushi-sweet.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#slogan{
+    margin-top: 10%;
+}
+#story{
+    background-color: #962323;
+}
+#recipes{
+    background-image: url("../image/Sushi-california.jpg");
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-attachment: fixed;
+}
+#menu ul{
+    list-style-type: none;
+}
+.price{
+    color: red;
+    float: right;
+}
+hr{
+    width: 100px;
+    background-color: red;
+    height: 3px;
+    border: none;
+    opacity: 1;
+}
+#ad{
+    position: fixed;
+    top: 100px;
+    left: 30%;
+    z-index: 1500;
+    display: none;
+}
+#close_ad{
+    width: 50px;
+    height: auto;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    cursor: pointer;
+}
+#vision{
+    height: 400;
+    width: 500px;
+    border: 3px orange solid;
+    box-sizing: border-box;
+    padding: 20px;
+    overflow: hidden;
+    position: absolute;
+    left: 0px;
+    top: -150px;
+    z-index: 2000;
+}
+#vision img{
+    width: 50%;
+    float: left;
+}
+
+#team{
+    background-image: url(../image/female-chef-presenting-something.jpg);
+    background-repeat: no-repeat;
+    background-size: auto 100%;
+    background-position: -50% 0%;
+}
+#goup_btn{
+position: fixed;
+bottom: 50px;
+right: 50px;
+z-index: 2500;
+display: none;
+}
+#soushi{
+    margin-left: -1500px;
+    opacity: 0;
+}
+#details{
+    margin-left: 15000px;
+    opacity: 0; 
+}
+/* Footer Styles */
+footer {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%) !important;
+    border-top: 3px solid #bbab7d;
+}
+
+footer a:hover {
+    color: #bbab7d !important;
+    transition: color 0.3s ease;
+}
+
+footer .social-links a {
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+footer .social-links a:hover {
+    transform: translateY(-3px);
+    color: #bbab7d !important;
+}
+
+footer .form-control {
+    border: 1px solid #444;
+    background: #2d2d2d;
+    color: white;
+}
+
+footer .form-control:focus {
+    border-color: #bbab7d;
+    box-shadow: 0 0 0 0.2rem rgba(255, 193, 7, 0.25);
+}
+
+footer .badge {
+    font-size: 0.75rem;
+    padding: 0.5rem 1rem;
+}
